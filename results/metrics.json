@@ -1,0 +1,231 @@
+{
+  "packets": 764137,
+  "training_packets": 85380,
+  "attack_starts_at_packet": 121658,
+  "normal_test_packets": 36278,
+  "attack_packets": 642479,
+  "attack_packets_strict": 568252,
+  "seeds": 3,
+  "methods": {
+    "KitNET (m=1)": {
+      "auc": [
+        0.9518,
+        0.0002
+      ],
+      "eer": [
+        0.0936,
+        0.0002
+      ],
+      "tpr_at_fpr_0": [
+        0.8812,
+        0.0
+      ],
+      "tpr_at_fpr_0.001": [
+        0.8817,
+        0.0
+      ],
+      "auc_strict_labels": [
+        0.9998,
+        0.0
+      ],
+      "false_alarm_rate_at_max_training_score": [
+        0.0,
+        0.0
+      ],
+      "detection_rate_at_max_training_score": [
+        0.8811,
+        0.0
+      ],
+      "autoencoders": 115
+    },
+    "KitNET (m=10)": {
+      "auc": [
+        0.9519,
+        0.0001
+      ],
+      "eer": [
+        0.0927,
+        0.0004
+      ],
+      "tpr_at_fpr_0": [
+        0.8811,
+        0.0
+      ],
+      "tpr_at_fpr_0.001": [
+        0.8819,
+        0.0
+      ],
+      "auc_strict_labels": [
+        0.9999,
+        0.0
+      ],
+      "false_alarm_rate_at_max_training_score": [
+        0.0,
+        0.0
+      ],
+      "detection_rate_at_max_training_score": [
+        0.8812,
+        0.0
+      ],
+      "autoencoders": 16
+    },
+    "Isolation forest": {
+      "auc": [
+        0.8464,
+        0.0
+      ],
+      "eer": [
+        0.1264,
+        0.0
+      ],
+      "tpr_at_fpr_0": [
+        0.0,
+        0.0
+      ],
+      "tpr_at_fpr_0.001": [
+        0.0001,
+        0.0
+      ],
+      "auc_strict_labels": [
+        0.8634,
+        0.0
+      ]
+    },
+    "Gaussian mixture": {
+      "auc": [
+        0.9504,
+        0.0
+      ],
+      "eer": [
+        0.0884,
+        0.0
+      ],
+      "tpr_at_fpr_0": [
+        0.8734,
+        0.0
+      ],
+      "tpr_at_fpr_0.001": [
+        0.8836,
+        0.0
+      ],
+      "auc_strict_labels": [
+        0.9999,
+        0.0
+      ]
+    },
+    "One feature: packets per sender, last minute": {
+      "auc": [
+        0.9417,
+        0.0
+      ],
+      "eer": [
+        0.1004,
+        0.0
+      ],
+      "tpr_at_fpr_0": [
+        0.8858,
+        0.0
+      ],
+      "tpr_at_fpr_0.001": [
+        0.8889,
+        0.0
+      ],
+      "auc_strict_labels": [
+        0.9961,
+        0.0
+      ]
+    }
+  },
+  "poisoned_training": {
+    "0.0%": {
+      "auc": [
+        0.9536,
+        0.0002
+      ],
+      "eer": [
+        0.0902,
+        0.0003
+      ],
+      "tpr_at_fpr_0": [
+        0.8856,
+        0.0
+      ],
+      "tpr_at_fpr_0.001": [
+        0.8859,
+        0.0
+      ]
+    },
+    "0.1%": {
+      "auc": [
+        0.9496,
+        0.0005
+      ],
+      "eer": [
+        0.092,
+        0.0003
+      ],
+      "tpr_at_fpr_0": [
+        0.0,
+        0.0
+      ],
+      "tpr_at_fpr_0.001": [
+        0.4316,
+        0.3219
+      ]
+    },
+    "1.0%": {
+      "auc": [
+        0.9434,
+        0.002
+      ],
+      "eer": [
+        0.0924,
+        0.0007
+      ],
+      "tpr_at_fpr_0": [
+        0.0,
+        0.0
+      ],
+      "tpr_at_fpr_0.001": [
+        0.0003,
+        0.0
+      ]
+    },
+    "5.0%": {
+      "auc": [
+        0.8304,
+        0.0165
+      ],
+      "eer": [
+        0.2477,
+        0.0143
+      ],
+      "tpr_at_fpr_0": [
+        0.0,
+        0.0
+      ],
+      "tpr_at_fpr_0.001": [
+        0.0002,
+        0.0001
+      ]
+    },
+    "10.0%": {
+      "auc": [
+        0.7299,
+        0.0504
+      ],
+      "eer": [
+        0.3048,
+        0.0667
+      ],
+      "tpr_at_fpr_0": [
+        0.0,
+        0.0
+      ],
+      "tpr_at_fpr_0.001": [
+        0.0002,
+        0.0001
+      ]
+    }
+  }
+}
